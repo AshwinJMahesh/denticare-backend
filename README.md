@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Denticare Django Backend
 
 Django REST API backend with PostgreSQL database for the Denticare dental clinic booking portal.
@@ -194,3 +195,6 @@ For production deployment:
 
 
 
+=======
+# denticare-backend
+>>>>>>> c6f16cb718fc040310f439e25aace51173f20072
